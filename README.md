@@ -12,7 +12,7 @@ Ultra-High Temperature (UHT): Milk is heated to about 135°C (275°F) for a few 
 This project focuses on automating the HTST pasteurization process using a PLC-based control system.  
 
 ## ⚙️ Project Overview  
-This automation system was designed using Programmable Logic Controllers (PLCs) to simulate and control the milk pasteurization process. It includes temperature monitoring, timing control, and safety checks — all visualized through a Human-Machine Interface (HMI).  
+This automation system was designed using Programmable Logic Controllers (PLCs) to simulate and control the milk pasteurization process. It includes temperature monitoring, timing control, and safety checks, all visualized through a Human-Machine Interface (HMI).  
 
 ## 🔁 Pasteurization Workflow  
 Below is the complete pasteurization process implemented in the system:  
